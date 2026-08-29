@@ -7,8 +7,8 @@ repository-code: "https://github.com/wangjianfttt/fusion-pebble-bed-heat-transfe
 authors:
   - family-names: Wang
     given-names: Jian
-    email: wjfttt@mail.ustc.edu.cn
     affiliation: "Anhui University of Science and Technology; Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"
+    email: wjfttt@mail.ustc.edu.cn
   - family-names: Wen
     given-names: Wei
     affiliation: "Anhui University of Science and Technology; Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"

@@ -1,6 +1,6 @@
 Dear Editor,
 
-We submit the original research article entitled **"Transient conjugate heat transfer in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction"** for consideration in the *International Journal of Heat and Mass Transfer*.
+We submit the original research article entitled **"Fixed-flow thermal transients in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction"** for consideration in the *International Journal of Heat and Mass Transfer*.
 
 The manuscript addresses pore-scale heat transfer in a solid-breeder fusion blanket, where helium advection, ceramic conduction, internal heating, conjugate fluid–solid exchange and wall cooling act simultaneously. The reference database contains 60 three-dimensional steady OpenFOAM states and 12 fixed-hydrodynamic thermal-step trajectories. Complete operating conditions and endpoint pairs are withheld from model fitting.
 

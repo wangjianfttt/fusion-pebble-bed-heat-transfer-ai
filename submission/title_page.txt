@@ -1,4 +1,4 @@
-Transient conjugate heat transfer in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction
+Fixed-flow thermal transients in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction
 
 Jian Wang a,b,*
 Wei Wen a,b
