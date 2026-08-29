@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use these data or programs, please cite the associated manuscript and archived dataset."
-title: "Transient conjugate heat transfer in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction"
+title: "Fixed-flow thermal transients in internally heated ceramic pebble beds: pore-resolved reference fields and graph–Transformer prediction"
 type: software
 license: MIT
 repository-code: "https://github.com/wangjianfttt/fusion-pebble-bed-heat-transfer-ai"
 authors:
   - family-names: Wang
     given-names: Jian
+    email: wjfttt@mail.ustc.edu.cn
     affiliation: "Anhui University of Science and Technology; Institute of Plasma Physics, Hefei Institutes of Physical Science, Chinese Academy of Sciences"
   - family-names: Wen
     given-names: Wei
